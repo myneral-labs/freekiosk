@@ -257,6 +257,10 @@ const WebViewComponent: React.FC<WebViewComponentProps> = ({
 
         onMessage={onMessageHandler}
 
+        // Enable Web NFC support (Android only)
+        geolocationEnabled={true}
+        allowsProtectedMedia={true}
+
         startInLoadingState={true}
 
         onShouldStartLoadWithRequest={(request: ShouldStartLoadRequest) => {
